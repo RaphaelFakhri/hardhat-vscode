@@ -46,7 +46,7 @@
   ],
   "scripts": {
     "build": "tsc -b",
-    "test": "node --test \"test/**/*.test.mts\"",
+    "test": "node --experimental-strip-types --test \"test/**/*.test.mts\"",
     "lint": "pnpm run prettier --check && pnpm run eslint",
     "lint:fix": "pnpm run prettier --write && pnpm run eslint --fix",
     "eslint": "eslint ./src/**/*.ts",
